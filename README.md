@@ -1,11 +1,6 @@
 ### <div align="center">I'm Sharmila Josine, a Frontend Developer 👨‍💻 </div>  
   
-
-- 🌱 I’m currently learning Mobile Development with React Native  
-  
-
 <br/>  
-
 
 ## My Skill Set  
 <table><tr><td valign="top" width="100%">
