@@ -1,4 +1,6 @@
-### <div align="center">I'm Sharmila Josine, a Frontend Developer 👨‍💻 </div>  
+### <div align="center">I'm Sharmila Josine, a Digital Learning Consultant Developer @UnicefMozambique 👨‍💻 </div>  
+
+Technology & Data | Web Development & AI | Digital Innovation for Sustainable Development
   
 <br/>  
 
